@@ -1,0 +1,31 @@
+question,option1,option2,option3,option4,answer
+What is a variable in C++?,A function,A container for storing data,A loop,A class,A container for storing data
+Which keyword declares a variable in C++?,var,let,varint,int,int
+What is the default value of an uninitialized int in C++?,0,1,-1,Garbage value,Garbage value
+Which of these is a valid variable name?,123var,var-name,_myVar,float,_myVar
+What is the size of 'int' in C++ (typically)?,2 bytes,4 bytes,8 bytes,Depends on compiler,Depends on compiler
+Which keyword makes a variable constant?,static,const,final,readonly,const
+What is scope of a variable?,Lifetime of program,Where it can be accessed,Its data type,Its memory address,Where it can be accessed
+Which storage class retains value between function calls?,auto,register,static,extern,static
+What is a global variable?,Variable declared inside main(),Variable declared outside all functions,Variable in a class,Variable in a header file,Variable declared outside all functions
+Which is NOT a primitive data type in C++?,int,float,double,string,string
+What is the purpose of if-else in C++?,Looping,Decision making,Function declaration,Memory allocation,Decision making
+Which operator has highest precedence in if conditions?,&&,||,!,==,!
+What is the output of: if(0) {cout<<"A";} else {cout<<"B";},A,B,No output,Compiler error,B
+Which is equivalent to if(x!=5)?,if(!x=5),if(x<>5),if(x==5),if(!(x==5)),if(!(x==5))
+What is nested if-else?,if inside another if,if after else,if with multiple conditions,if with loops,if inside another if
+What is dangling else problem?,Else without if,Multiple else for one if,Else with wrong indentation,Unreachable else,Multiple else for one if
+Which loop is entry-controlled?,for,while,do-while,both for and while,both for and while
+What is the output of: for(int i=0;i<5;i++) {cout<<i;},01234,12345,1234,02468,01234
+Which loop executes at least once?,for,while,do-while,None,do-while
+What is an infinite loop?,Loop that never ends,Loop with no body,Loop with zero iterations,Loop with break statement,Loop that never ends
+Which is NOT a loop control statement?,break,continue,goto,return,goto
+What is the output of: int i=0; while(i++<5) {cout<<i;},01234,12345,1234,02468,12345
+What is an array?,Collection of different data types,Collection of same data types,Single variable,Function pointer,Collection of same data types
+How to declare an array of 5 integers?,int array[5];,array int[5];,int[5] array;,integer array(5);,int array[5];
+What is index of first element in array?,0,1,-1,Depends on compiler,0
+What is the output of: int arr[3]={1}; cout<<arr[2];,0,1,Garbage value,Compiler error,0
+How to initialize all array elements to zero?,int arr[5]={0};,int arr[5]={};,int arr[5]={0,0,0,0,0};,All of these,All of these
+What is a multidimensional array?,Array of arrays,Array of pointers,Array of functions,Array of classes,Array of arrays
+Which is correct about C++ strings?,Null-terminated character arrays,Primitive data type,Cannot be indexed,Immutable,Null-terminated character arrays
+What is sizeof(int[10]) on 32-bit system?,10,20,40,Depends on compiler,40

@@ -1,0 +1,40 @@
+name: learn_nest
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.8.1 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  video_player: ^2.7.0
+  syncfusion_flutter_pdfviewer: ^24.2.9
+  path_provider: ^2.1.2
+  shared_preferences: ^2.5.3
+  csv: ^6.0.0
+  universal_html: ^2.2.4
+  flutter_widget_from_html_core: ^0.15.2
+  http: ^1.1.0
+  confetti: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/quiz.csv
+    - assets/variable.mp4
+    - assets/if-else.mp4
+    - assets/loops.mp4
+    - assets/arrays.mp4
+    - assets/variables.pdf
+    - assets/iff-else.pdf
+    - assets/loop.pdf
+    - assets/array.pdf
+    - assets/book.pdf
